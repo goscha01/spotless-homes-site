@@ -1,8 +1,8 @@
 {
   "aggregate": {
-    "totalRatingCount": 83,
-    "averageRating": 4.86,
-    "lastUpdated": "2026-12-06T19:06:27.905Z",
+    "totalRatingCount": 84,
+    "averageRating": 4.82,
+    "lastUpdated": "2026-12-08T00:22:44.356Z",
     "perPlace": [
       {
         "title": "Spotless Homes Tampa",
@@ -25,8 +25,8 @@
         "label": "Jacksonville",
         "accountId": "accounts/103234163269032571833",
         "locationId": "locations/18380617265025283816",
-        "userRatingCount": 19,
-        "rating": 5
+        "userRatingCount": 20,
+        "rating": 4.8
       }
     ]
   },
